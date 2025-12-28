@@ -1,0 +1,1 @@
+A fun cli tiriva game of npm packages.
